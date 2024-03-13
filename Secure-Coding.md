@@ -6,4 +6,4 @@ All code is written with security front of mind, adhering to practices that avoi
 
 Code samples and guidelines for secure coding in PHP and other languages are available.
 
-[Learn More](#link-to-detailed-page-or-external-resource)
+[Learn More](https://github.com/boloto1979/Security-Driven-Development/wiki/SDD-in-Languages)
