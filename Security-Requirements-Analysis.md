@@ -1,5 +1,3 @@
-# Security Requirements Analysis
-
 Before writing any code, we determine the security requirements that our software must meet. This includes:
 
 - Authentication protocols
