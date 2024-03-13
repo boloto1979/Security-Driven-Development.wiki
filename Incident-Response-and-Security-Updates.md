@@ -1,5 +1,3 @@
-# Incident Response and Security Updates
-
 We are prepared to respond to security incidents with:
 
 - A clear incident response plan
