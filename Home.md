@@ -11,5 +11,7 @@ This wiki is dedicated to integrating security best practices into every stage o
 5. [Security-Focused Code Review](https://github.com/boloto1979/Security-Driven-Development/wiki/Security%E2%80%90Focused-Code-Review)
 6. [Incident Response and Security Updates](https://github.com/boloto1979/Security-Driven-Development/wiki/Incident-Response-and-Security-Updates)
 7. [Security Training and Awareness](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Training-and-Awareness)
+8. [FAQ](https://github.com/boloto1979/Security-Driven-Development/wiki/FAQ)
+9. [Contribution Guidelines](https://github.com/boloto1979/Security-Driven-Development/wiki/Contribution-Guidelines)
 
 Let's build secure software together!
