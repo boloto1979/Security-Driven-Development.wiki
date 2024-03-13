@@ -4,12 +4,12 @@ This wiki is dedicated to integrating security best practices into every stage o
 
 ## Contents
 
-1. [Security Requirements Analysis](#security-requirements-analysis)
-2. [Secure Design](#secure-design)
-3. [Secure Coding](#secure-coding)
-4. [Security Testing](#security-testing)
-5. [Security-Focused Code Review](#security-focused-code-review)
-6. [Incident Response and Security Updates](#incident-response-and-security-updates)
-7. [Security Training and Awareness](#security-training-and-awareness)
+1. [Security Requirements Analysis](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Requirements-Analysis)
+2. [Secure Design](https://github.com/boloto1979/Security-Driven-Development/wiki/Secure-Design)
+3. [Secure Coding](https://github.com/boloto1979/Security-Driven-Development/wiki/Secure-Coding)
+4. [Security Testing](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Testing)
+5. [Security-Focused Code Review](https://github.com/boloto1979/Security-Driven-Development/wiki/Security%E2%80%90Focused-Code-Review)
+6. [Incident Response and Security Updates](https://github.com/boloto1979/Security-Driven-Development/wiki/Incident-Response-and-Security-Updates)
+7. [Security Training and Awareness](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Training-and-Awareness)
 
 Let's build secure software together!
