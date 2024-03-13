@@ -1,5 +1,3 @@
-# Secure Design
-
 Our design philosophy incorporates:
 
 - Principle of least privilege
