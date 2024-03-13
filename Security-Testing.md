@@ -1,5 +1,3 @@
-# Security Testing
-
 We rigorously test our software for security vulnerabilities using:
 
 - Penetration testing
