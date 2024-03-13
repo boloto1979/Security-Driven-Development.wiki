@@ -1,5 +1,3 @@
-# Security Training and Awareness
-
 We foster a culture of security by:
 
 - Providing training on security best practices
