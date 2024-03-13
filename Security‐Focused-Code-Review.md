@@ -1,5 +1,3 @@
-# Security-Focused Code Review
-
 Peer reviews focus on security by:
 
 - Checking adherence to secure coding practices
