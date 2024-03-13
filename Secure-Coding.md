@@ -1,5 +1,3 @@
-# Secure Coding
-
 All code is written with security front of mind, adhering to practices that avoid common vulnerabilities such as:
 
 - SQL injection
