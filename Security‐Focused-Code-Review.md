@@ -28,9 +28,9 @@ The main objectives of our security-focused code reviews are to:
 - **Document Findings:** All findings from the code review should be documented, including the risk level and proposed mitigations.
 - **Follow-Up:** Ensure that identified issues are addressed and re-reviewed to confirm they have been resolved.
 
-# Example PHP Code Review
+## Example PHP Code Review
 
-## Submitted Code
+### Submitted Code
 
 ```php
 <?php
@@ -44,7 +44,7 @@ $result = mysqli_query($connection, $query);
 
 **Issue:** Potential SQL Injection Vulnerability
 
-### Description
+#### Description
 
 The code directly incorporates a user-supplied id from the GET request into the SQL query without any form of validation or sanitization. This practice leaves the application vulnerable to SQL injection attacks, where an attacker could manipulate the id parameter to execute arbitrary SQL commands.
 
