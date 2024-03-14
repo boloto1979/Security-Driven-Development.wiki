@@ -1,7 +1,6 @@
 ---
 ## Stay Connected
 - [Home](https://github.com/boloto1979/Security-Driven-Development/wiki)
-- [Documentation](https://github.com/boloto1979/Security-Driven-Development/blob/main/README.md)
 - [FAQ](https://github.com/boloto1979/Security-Driven-Development/wiki/FAQ)
 - [Support](pedro.lima1979@hotmail.com)
 
