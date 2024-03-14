@@ -6,4 +6,4 @@ Before writing any code, we determine the security requirements that our softwar
 - Integrity checks
 - Auditing capabilities
 
-[Learn More](#link-to-detailed-page-or-external-resource)
+[Learn More](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Requirements)
