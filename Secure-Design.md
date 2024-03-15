@@ -15,6 +15,4 @@ Our secure design principles are integral to the development process, ensuring t
 - **Definition:** Dividing critical tasks and privileges among multiple users or systems to reduce the risk of fraudulent or malicious activity.
 - **Implementation:** In practice, SoD means ensuring that no single entity has control over all aspects of any critical function. For example, the person who requests a financial transaction should not be the same person who authorizes it. In software development, this might translate to having separate roles for code development, code review, and code deployment.
 
-## Conclusion
-
 Incorporating these principles of secure design from the early stages of development helps in creating a robust and resilient software architecture. By ensuring the Principle of Least Privilege, employing Defense in Depth strategies, and adhering to the Separation of Duties, we lay a strong foundation for securing our software against a wide array of potential threats. This proactive approach to security significantly contributes to the overall integrity, confidentiality, and availability of our systems.
