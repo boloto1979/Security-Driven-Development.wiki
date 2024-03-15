@@ -67,6 +67,56 @@ function authenticateUser($username, $password) {
 ```
 This function now incorporates several security practices, including the use of prepared statements to prevent SQL injection, password hashing, and exception handling. It exemplifies how security should be integrated at every development stage, from requirements analysis to exception handling.
 
-Examples of other languages coming soon...
+# JavaScript
+
+In JavaScript, user input can come from various sources, such as form fields, URLs, and APIs. It's crucial to validate and sanitize these inputs to prevent injection attacks like Cross-Site Scripting (XSS) and SQL Injection.
+
+```javascript
+function sanitizeInput(input) {
+  const map = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#x27;',
+    "/": '&#x2F;',
+  };
+  const reg = /[&<>"'/]/ig;
+  return input.replace(reg, (match)=>(map[match]));
+}
+```
+## 1.Principle of Least Privilege
+n the context of JavaScript, especially on the server-side with Node.js, it's important to run code with the least privileges necessary. This might mean running the service under a user with limited permissions on the operating system and employing sandboxing techniques for third-party code.
+## 2.Encryption
+For protecting sensitive data, it's essential to use robust encryption libraries. In Node.js, you can use the `crypto` module to implement password hashing and encryption.
+```javascript
+const crypto = require('crypto');
+
+function hashPassword(password) {
+  const salt = crypto.randomBytes(16).toString('hex');
+  const hash = crypto.pbkdf2Sync(password, salt, 1000, 64, `sha512`).toString(`hex`);
+  return { salt, hash };
+}
+
+function verifyPassword(storedHash, storedSalt, password) {
+  const hash = crypto.pbkdf2Sync(password, storedSalt, 1000, 64, 'sha512').toString('hex');
+  return storedHash === hash;
+}
+```
+## 3.Safe Use of External APIs
+When using external APIs or third-party libraries, always validate input and output data. Additionally, keep libraries up-to-date to protect against known vulnerabilities.
+## 4.Auditing and Logging
+Implement a robust auditing and logging system to monitor and record critical actions within the application. This is useful for detecting and responding to suspicious or malicious activities.
+```javascript
+function logEvent(event) {
+  console.log(`${new Date().toISOString()}: ${event}`);
+}
+```
+## 5.Authentication and Session Management
+For web apps, use JWT tokens for managing user sessions and ensure robust authentication mechanisms, such as OAuth 2.0 or OpenID Connect, are implemented where applicable.
+
+These are just some of the fundamental principles of Security-Driven Development applied to JavaScript. 
+
+***Examples of other languages coming soon...***
 
 
