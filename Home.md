@@ -12,8 +12,9 @@ This wiki is dedicated to integrating security best practices into every stage o
 6. [Incident Response and Security Updates](https://github.com/boloto1979/Security-Driven-Development/wiki/Incident-Response-and-Security-Updates)
 7. [Security Training and Awareness](https://github.com/boloto1979/Security-Driven-Development/wiki/Security-Training-and-Awareness)
 8. [SDD in Languages](https://github.com/boloto1979/Security-Driven-Development/wiki/SDD-in-Languages)
-9. [Secure Pointer Management in C and C](https://github.com/boloto1979/Security-Driven-Development/wiki/Secure-Pointer-Management-in-C-and-C--)
-10. [FAQ](https://github.com/boloto1979/Security-Driven-Development/wiki/FAQ)
-11. [Contribution Guidelines](https://github.com/boloto1979/Security-Driven-Development/wiki/Contribution-Guidelines)
+9. [SDD in Laravel Framework](https://github.com/boloto1979/Security-Driven-Development/wiki/SDD-in-Laravel-Framework)
+10. [Secure Pointer Management in C and C](https://github.com/boloto1979/Security-Driven-Development/wiki/Secure-Pointer-Management-in-C-and-C--)
+11. [FAQ](https://github.com/boloto1979/Security-Driven-Development/wiki/FAQ)
+12. [Contribution Guidelines](https://github.com/boloto1979/Security-Driven-Development/wiki/Contribution-Guidelines)
 
 Let's build secure software together!
